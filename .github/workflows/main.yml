@@ -1,0 +1,18 @@
+tanishrs-dotcom ➜ /workspaces/project1 (main) $ cat > .github/workflows/ci.yml << 'EOF'                                          python --version
+                                                 cat > .github/workflows/ci.yml << 'EOF'                                          mkdir -p .github/workflows
+                                                 cat > test_app.py << 'EOF'
+from app import app, calculate_total
+     flask import Flask, jsonify                       test_
+     app import app, calculate_total                   requirements.txt
+alask                                            cat > .github/workflows/ci.yml << 'EOF'                                          mkdir -p .github/workflows
+                                                 cat > app.py << 'EOF'
+from flask import Flask, jsonify
+
+app = Flask(_name_)
+
+
+def calculate_total(prices):
+    return sum(prices)
+
+
+        run: docker build -t shopkart:${{ github.sha }} .cat > app.py << 'EOF'
