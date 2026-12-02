@@ -1,6 +1,6 @@
 from flask import Flask, jsonify
 
-app = Flask(_name_)
+app = Flask(__name__)
 
 
 def calculate_total(prices):
@@ -12,5 +12,5 @@ def home():
     return jsonify(message="Welcome to ShopKart")
 
 
-if _name_ == "_main_":
+if __name__ == "_main_":
     app.run(host="0.0.0.0", port=5000)
